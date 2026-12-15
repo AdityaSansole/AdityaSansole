@@ -1,39 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
   <title id="title">Aditya Narayan Sansole — AI Developer</title>
-  <desc id="desc">RAG systems, LLM applications, document intelligence, and Python backends.</desc>
+  <desc id="desc">A late-night pixel-art scene with headphones, alongside Aditya's RAG and AI engineering profile.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b0d12"/>
-      <stop offset="0.58" stop-color="#111923"/>
-      <stop offset="1" stop-color="#10221e"/>
+      <stop offset=".62" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1a2440"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#9be4bf"/>
-      <stop offset="1" stop-color="#94d9e8"/>
-    </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#94d9e8" stroke-opacity=".055" stroke-width="1"/>
+    <pattern id="pixels" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0h2v2H0zM12 12h2v2h-2z" fill="#9bc5f5" opacity=".11"/>
     </pattern>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="24"/>
-    </filter>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9bc5f5"/><stop offset="1" stop-color="#c6b6ff"/>
+    </linearGradient>
   </defs>
-  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
-  <ellipse cx="1050" cy="40" rx="180" ry="125" fill="#9be4bf" opacity=".1" filter="url(#glow)"/>
-  <g fill="none" stroke="url(#accent)" stroke-opacity=".34">
-    <circle cx="1030" cy="153" r="105"/>
-    <circle cx="1030" cy="153" r="76"/>
-    <circle cx="1030" cy="153" r="47"/>
-    <path d="M925 153h210M1030 48v210M956 79l148 148M1104 79 956 227"/>
-    <path d="M805 75h62v42h-62zM867 96h43M810 204h85v35h-85zM895 221h39"/>
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#pixels)"/>
+  <path d="M0 270h1200v70H0z" fill="#0a0d14" opacity=".75"/>
+  <path d="M870 25h270v215H870z" fill="#171f34" stroke="#3b4c70" stroke-width="4"/>
+  <path d="M900 30v205m72-205v205m72-205v205m72-205v205M875 100h260m-260 70h260" stroke="#768db8" stroke-width="5" opacity=".52"/>
+  <path d="M1040 30h95v65h-95z" fill="#536d98" opacity=".42"/>
+  <path d="M1020 230h220v36h-220z" fill="#28344c"/>
+  <!-- Pixel-art late-night builder, headphones, and desk -->
+  <g>
+    <path d="M945 125h24V92h24V68h96v24h24v72h-24v48h-24v24h-96v-24h-24v-48h-24v-39z" fill="#080b12"/>
+    <path d="M969 101h24V77h72v24h24v48h-24v48h-72v-24h-24z" fill="#efb6a2"/>
+    <path d="M969 101h24V77h24V53h72v24h24v48h-24v-24h-24V77h-48v24h-24v24h-24z" fill="#080a10"/>
+    <path d="M993 137h24v8h-24zm48 0h24v8h-24z" fill="#111521"/>
+    <path d="M1001 139h8v8h-8zm48 0h8v8h-8z" fill="#9bc5f5"/>
+    <path d="M1025 153h16v8h-16z" fill="#c78278"/>
+    <path d="M1001 169h40v8h-40z" fill="#a86568"/>
+    <path d="M945 113h24v72h-24zm168 0h24v72h-24z" fill="#c6b6ff"/>
+    <path d="M953 125h16v48h-16zm168 0h16v48h-16z" fill="#e2e8f0"/>
+    <path d="M993 201h72v24h-72z" fill="#efb6a2"/>
+    <path d="M921 225h192v44H921z" fill="#101521"/>
+    <path d="M897 252h240v20H897z" fill="#26334c"/>
+    <path d="M921 272h216v12H921z" fill="#111827"/>
+    <path d="M1137 184h24v40h-24z" fill="#111827"/>
+    <path d="M1145 160h8v24h-8z" fill="#9bc5f5"/>
+    <path d="M1141 148h16v12h-16z" fill="#c6b6ff"/>
   </g>
-  <circle cx="810" cy="96" r="4" fill="#9be4bf"/>
-  <circle cx="934" cy="221" r="4" fill="#94d9e8"/>
-  <rect x="64" y="57" width="7" height="182" rx="3.5" fill="url(#accent)"/>
-  <text x="100" y="101" fill="#9be4bf" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="3">AI DEVELOPER  /  RAG &amp; LLM SYSTEMS</text>
-  <text x="96" y="165" fill="#f0f3f5" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="700" letter-spacing="-1.6">Aditya Narayan Sansole</text>
-  <text x="100" y="204" fill="#b7c3ca" font-family="Arial, Helvetica, sans-serif" font-size="19">Document intelligence · Python backends · Applied AI</text>
-  <text x="100" y="248" fill="#8b9aa5" font-family="Consolas, 'Courier New', monospace" font-size="13">BUILDING USEFUL SYSTEMS, FROM RETRIEVAL TO RELIABLE APIs</text>
-  <rect x="64" y="276" width="1072" height="2" rx="1" fill="url(#accent)" opacity=".85"/>
+  <path d="M54 52h6v230h-6z" fill="url(#blue)"/>
+  <text x="88" y="89" fill="#9bc5f5" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2.5">AI DEVELOPER  /  RAG &amp; LLM SYSTEMS</text>
+  <text x="84" y="150" fill="#f0f3f5" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="-1.2">Aditya Narayan Sansole</text>
+  <text x="88" y="190" fill="#c2cde0" font-family="Arial, Helvetica, sans-serif" font-size="18">Document intelligence · Python backends · Applied AI</text>
+  <rect x="88" y="220" width="330" height="36" rx="5" fill="#151d2b" stroke="#364765"/>
+  <circle cx="105" cy="238" r="5" fill="#9bc5f5"/>
+  <text x="120" y="243" fill="#c6b6ff" font-family="Consolas, 'Courier New', monospace" font-size="12">shipping thoughtful systems, one pixel at a time</text>
+  <rect x="54" y="298" width="1092" height="2" fill="url(#blue)" opacity=".85"/>
 </svg>
