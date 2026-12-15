@@ -1,51 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
-  <title id="title">Aditya Narayan Sansole — AI Developer</title>
-  <desc id="desc">A late-night pixel-art scene with headphones, alongside Aditya's RAG and AI engineering profile.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Aditya Narayan Sansole | AI Developer</title>
+  <desc id="desc">Pixel-art portrait inspired by Aditya's avatar: a dark-haired developer in a black hoodie and white headphones, holding a drink beside a blue nighttime window.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0d12"/>
-      <stop offset=".62" stop-color="#111827"/>
-      <stop offset="1" stop-color="#1a2440"/>
-    </linearGradient>
-    <pattern id="pixels" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M0 0h2v2H0zM12 12h2v2h-2z" fill="#9bc5f5" opacity=".11"/>
-    </pattern>
-    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#9bc5f5"/><stop offset="1" stop-color="#c6b6ff"/>
-    </linearGradient>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101522"/><stop offset=".58" stop-color="#202d46"/><stop offset="1" stop-color="#101625"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9bc5f5"/><stop offset="1" stop-color="#c6b6ff"/></linearGradient>
+    <pattern id="grain" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M2 2h2v2H2zm12 10h2v2h-2z" fill="#c4d8ff" opacity=".16"/></pattern>
   </defs>
-  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="22" fill="url(#pixels)"/>
-  <path d="M0 270h1200v70H0z" fill="#0a0d14" opacity=".75"/>
-  <path d="M870 25h270v215H870z" fill="#171f34" stroke="#3b4c70" stroke-width="4"/>
-  <path d="M900 30v205m72-205v205m72-205v205m72-205v205M875 100h260m-260 70h260" stroke="#768db8" stroke-width="5" opacity=".52"/>
-  <path d="M1040 30h95v65h-95z" fill="#536d98" opacity=".42"/>
-  <path d="M1020 230h220v36h-220z" fill="#28344c"/>
-  <!-- Pixel-art late-night builder, headphones, and desk -->
-  <g>
-    <path d="M945 125h24V92h24V68h96v24h24v72h-24v48h-24v24h-96v-24h-24v-48h-24v-39z" fill="#080b12"/>
-    <path d="M969 101h24V77h72v24h24v48h-24v48h-72v-24h-24z" fill="#efb6a2"/>
-    <path d="M969 101h24V77h24V53h72v24h24v48h-24v-24h-24V77h-48v24h-24v24h-24z" fill="#080a10"/>
-    <path d="M993 137h24v8h-24zm48 0h24v8h-24z" fill="#111521"/>
-    <path d="M1001 139h8v8h-8zm48 0h8v8h-8z" fill="#9bc5f5"/>
-    <path d="M1025 153h16v8h-16z" fill="#c78278"/>
-    <path d="M1001 169h40v8h-40z" fill="#a86568"/>
-    <path d="M945 113h24v72h-24zm168 0h24v72h-24z" fill="#c6b6ff"/>
-    <path d="M953 125h16v48h-16zm168 0h16v48h-16z" fill="#e2e8f0"/>
-    <path d="M993 201h72v24h-72z" fill="#efb6a2"/>
-    <path d="M921 225h192v44H921z" fill="#101521"/>
-    <path d="M897 252h240v20H897z" fill="#26334c"/>
-    <path d="M921 272h216v12H921z" fill="#111827"/>
-    <path d="M1137 184h24v40h-24z" fill="#111827"/>
-    <path d="M1145 160h8v24h-8z" fill="#9bc5f5"/>
-    <path d="M1141 148h16v12h-16z" fill="#c6b6ff"/>
-  </g>
-  <path d="M54 52h6v230h-6z" fill="url(#blue)"/>
-  <text x="88" y="89" fill="#9bc5f5" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2.5">AI DEVELOPER  /  RAG &amp; LLM SYSTEMS</text>
-  <text x="84" y="150" fill="#f0f3f5" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="-1.2">Aditya Narayan Sansole</text>
-  <text x="88" y="190" fill="#c2cde0" font-family="Arial, Helvetica, sans-serif" font-size="18">Document intelligence · Python backends · Applied AI</text>
-  <rect x="88" y="220" width="330" height="36" rx="5" fill="#151d2b" stroke="#364765"/>
-  <circle cx="105" cy="238" r="5" fill="#9bc5f5"/>
-  <text x="120" y="243" fill="#c6b6ff" font-family="Consolas, 'Courier New', monospace" font-size="12">shipping thoughtful systems, one pixel at a time</text>
-  <rect x="54" y="298" width="1092" height="2" fill="url(#blue)" opacity=".85"/>
+  <rect width="1200" height="360" rx="18" fill="url(#room)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grain)"/>
+  <!-- Cool blue window and distant night lights -->
+  <path d="M756 26h380v234H756z" fill="#141d31" stroke="#526a91" stroke-width="5"/>
+  <path d="M788 31v224m100-224v224m100-224v224m100-224v224M761 112h370m-370 76h370" stroke="#8199c0" stroke-width="7" opacity=".56"/>
+  <path d="M1000 33h130v75h-130z" fill="#7187ae" opacity=".24"/>
+  <path d="M818 82h12v12h-12zm60 94h12v12h-12zm116-70h12v12h-12zm91 74h12v12h-12z" fill="#d9e7ff" opacity=".72"/>
+  <path d="M706 250h450v42H706z" fill="#111725"/>
+  <!-- Chair back -->
+  <path d="M805 231h250v105H805z" fill="#11141d" stroke="#252c3b" stroke-width="6"/>
+  <!-- Hoodie silhouette and shoulders -->
+  <path d="M790 224h68v-34h48v-20h102v20h50v34h66v136H768V258h22z" fill="#080b12"/>
+  <path d="M802 242h40v88h-40zm302 0h40v88h-40z" fill="#121722"/>
+  <path d="M868 211h164v149H868z" fill="#0b0e15"/>
+  <path d="M935 214h13v146h-13z" fill="#252c3a"/>
+  <path d="M912 260h58v8h-58zm0 22h58v8h-58z" fill="#161c28"/>
+  <!-- Neck and face -->
+  <path d="M894 185h116v55H894z" fill="#d9917d"/>
+  <path d="M877 111h151v105h-18v26h-96v-22h-24v-28h-13z" fill="#f0b39c"/>
+  <path d="M877 156h21v34h-21zm151-9h18v35h-18z" fill="#d9917d"/>
+  <!-- Messy black hair -->
+  <path d="M860 129h13V87h26V62h25V43h102v19h26v23h20v54h-17v22h-22v-45h-21v-19h-25v18h-21v-14h-24v19h-22v22h-22v25h-22v-27h-16z" fill="#070910"/>
+  <path d="M886 91h24V69h25V55h77v18h24v26h-37V86h-23v19h-25V93h-22v21h-23v26h-20z" fill="#111521"/>
+  <path d="M870 139h18v45h-18zm158 4h17v38h-17zm-126-69h17V58h22V43h18v23h-24v20h-20v28h-13z" fill="#05070d"/>
+  <!-- Eyes, brows, and blush -->
+  <path d="M901 145h34v8h-34zm69 0h34v8h-34z" fill="#392b2d"/>
+  <path d="M910 153h19v14h-19zm69 0h19v14h-19z" fill="#12131a"/>
+  <path d="M916 155h7v7h-7zm69 0h7v7h-7z" fill="#d9e8ff"/>
+  <path d="M897 176h22v7h-22zm104 0h18v7h-18z" fill="#d98980" opacity=".72"/>
+  <path d="M944 180h24v7h-24z" fill="#b46d68"/>
+  <!-- White headphones resting around the neck -->
+  <path d="M884 194h18v27h-18zm117 0h18v27h-18z" fill="#f1f3f5"/>
+  <path d="M891 201h8v15h-8zm117 0h8v15h-8z" fill="#9aaac6"/>
+  <path d="M902 220h17v15h-17zm82 0h17v15h-17z" fill="#e5e9f2"/>
+  <!-- Sleeves, hand, and the blue drink can from the avatar -->
+  <path d="M798 237h51v50h-26v38h-54v-48h29z" fill="#111725"/>
+  <path d="M815 292h40v17h-40z" fill="#efb39c"/>
+  <path d="M783 263h27v17h-27zm10 17h22v16h-22z" fill="#d9907c"/>
+  <path d="M751 262h52v112h-52z" fill="#3f628f" stroke="#9ab6df" stroke-width="4"/>
+  <path d="M758 270h38v11h-38zm0 72h38v8h-38z" fill="#7697c3"/>
+  <path d="M757 297h40v29h-40z" fill="#263d60"/>
+  <path d="M768 304h21v6h-21zm4 10h14v5h-14z" fill="#dbe8ff"/>
+  <path d="M764 251h26v12h-26z" fill="#b7c7e0"/>
+  <!-- Left-side identity and role -->
+  <path d="M54 48h6v248h-6z" fill="url(#accent)"/>
+  <text x="86" y="82" fill="#a9c9f5" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2">AI DEVELOPER  /  RAG &amp; LLM SYSTEMS</text>
+  <text x="82" y="145" fill="#f4f5f8" font-family="Arial, Helvetica, sans-serif" font-size="41" font-weight="700" letter-spacing="-1">Aditya Narayan Sansole</text>
+  <text x="86" y="183" fill="#c7d2e4" font-family="Arial, Helvetica, sans-serif" font-size="17">Document intelligence ? Python backends ? Applied AI</text>
+  <rect x="86" y="220" width="354" height="38" rx="5" fill="#161e2d" stroke="#526a91"/>
+  <circle cx="104" cy="239" r="5" fill="#a8cbf7"/>
+  <text x="120" y="243" fill="#d6cafa" font-family="Consolas, 'Courier New', monospace" font-size="12">building useful AI, one pixel at a time</text>
+  <rect x="54" y="316" width="1092" height="2" fill="url(#accent)" opacity=".9"/>
 </svg>
+
