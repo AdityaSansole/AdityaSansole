@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Aditya Narayan Sansole — AI Developer, RAG and LLM systems" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Pixel-art portrait inspired by Aditya's avatar: AI Developer focused on RAG and Python backends" width="100%" />
   <br />
   <a href="https://adityasansole.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-9bc5f5?style=for-the-badge&logo=github&logoColor=0b0d12" alt="Portfolio" /></a>
   <a href="mailto:adityasansole99@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-c6b6ff?style=for-the-badge&logo=gmail&logoColor=0b0d12" alt="Email" /></a>
@@ -11,7 +11,7 @@
 
 ## About
 
-I’m **Aditya Narayan Sansole**, an AI Developer focused on **RAG, LLM applications, document intelligence, and Python backends**. I build end-to-end systems—from ingestion, OCR, and retrieval to validated APIs and useful interfaces. My profile has a late-night pixel-art look inspired by my avatar; the work itself stays focused on practical AI engineering.
+I’m **Aditya Narayan Sansole**, an AI Developer focused on **RAG, LLM applications, document intelligence, and Python backends**. I build end-to-end systems—from ingestion, OCR, and retrieval to validated APIs and useful interfaces. The visual theme follows my pixel-art avatar—a dark hoodie, white headphones, and cool night-window blues—while the work stays focused on practical AI engineering.
 
 - **Currently focused on:** RAG pipelines, multi-user retrieval, document AI, and local LLM workflows
 - **Backend:** Python, FastAPI, Flask, Django, REST APIs, Pydantic
