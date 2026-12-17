@@ -76,3 +76,4 @@ Offline document Q&A using local embeddings and Ollama, designed to keep source 
 
 **Interested in an entry-level AI engineering opportunity?**  
 [Email me](mailto:adityasansole99@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/aditya-sansole-13b3a0306/) · [View my portfolio](https://adityasansole.github.io/)
+
