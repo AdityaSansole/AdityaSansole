@@ -56,7 +56,39 @@ Offline document Q&A using local embeddings and Ollama, designed to keep source 
 
 ## Tools and technologies
 
-**Python · FastAPI · Flask · Django · FAISS · Sentence Transformers · LangChain · LangGraph · Ollama · Groq · Gemini · SQLite · MySQL · Pytest · Git**
+<p>Explore the tools I use by opening a category. Each badge links to the technology’s official site or documentation.</p>
+
+<details>
+  <summary><strong>AI, LLMs &amp; retrieval</strong> · RAG, embeddings, orchestration, and inference</summary>
+  <br />
+  <a href="https://github.com/facebookresearch/faiss"><img src="https://img.shields.io/badge/FAISS-Vector%20search-253b34?style=for-the-badge" alt="FAISS — vector search" /></a>
+  <a href="https://www.sbert.net/"><img src="https://img.shields.io/badge/Sentence%20Transformers-Embeddings-253b34?style=for-the-badge" alt="Sentence Transformers — embeddings" /></a>
+  <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-LLM%20framework-253b34?style=for-the-badge" alt="LangChain — LLM framework" /></a>
+  <a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-Agent%20workflows-253b34?style=for-the-badge" alt="LangGraph — agent workflows" /></a>
+  <a href="https://ollama.com/"><img src="https://img.shields.io/badge/Ollama-Local%20inference-253b34?style=for-the-badge" alt="Ollama — local inference" /></a>
+  <a href="https://console.groq.com/docs"><img src="https://img.shields.io/badge/Groq-Model%20API-253b34?style=for-the-badge" alt="Groq — model API" /></a>
+  <a href="https://ai.google.dev/gemini-api/docs"><img src="https://img.shields.io/badge/Gemini-Model%20API-253b34?style=for-the-badge" alt="Gemini — model API" /></a>
+</details>
+
+<details>
+  <summary><strong>Backend &amp; APIs</strong> · Python services, web frameworks, and validation</summary>
+  <br />
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-222222?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" /></a>
+  <a href="https://www.djangoproject.com/"><img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django" /></a>
+  <a href="https://docs.pydantic.dev/"><img src="https://img.shields.io/badge/Pydantic-Validation-253b34?style=for-the-badge" alt="Pydantic — data validation" /></a>
+  <img src="https://img.shields.io/badge/REST%20APIs-Integration-253b34?style=for-the-badge" alt="REST APIs" />
+</details>
+
+<details>
+  <summary><strong>Data &amp; engineering</strong> · Databases, testing, and version control</summary>
+  <br />
+  <a href="https://www.sqlite.org/docs.html"><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" /></a>
+  <a href="https://dev.mysql.com/doc/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" /></a>
+  <a href="https://docs.pytest.org/"><img src="https://img.shields.io/badge/Pytest-Testing-253b34?style=for-the-badge" alt="Pytest — testing" /></a>
+  <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" /></a>
+</details>
 
 ## Experience
 
